@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.env
+venv/
+.venv/
+env/
+
+# LibRadtran Build Artifacts & Binaries
+# We typically don't want to commit compiled binaries as they are OS-specific
+libRadtran-*/bin/*
+!libRadtran-*/bin/Makefile
+!libRadtran-*/bin/Makefile.in
+*.o
+*.obj
+*.exe
+config.status
+config.log
+autom4te.cache/
+
+# Random data/logs
+*.log
+*.tmp
+randomseed
